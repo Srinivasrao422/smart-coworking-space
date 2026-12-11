@@ -169,7 +169,7 @@ async function handleAuthSubmit(e) {
       const role = document.getElementById("auth-role").value;
       const company = document.getElementById("auth-company").value;
       await API.register({ email, password, full_name, role, company_name: company });
-      showToast("Account successfully registered! Welcome to SmartCoWork.", "success");
+      showToast("Account successfully registered! Welcome to Flexo Spaces.", "success");
     } else {
       await API.login(email, password);
       showToast("Authentication confirmed. Welcome back!", "success");

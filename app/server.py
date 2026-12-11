@@ -333,7 +333,7 @@ class CoworkingRequestHandler(http.server.SimpleHTTPRequestHandler):
                 create_notification(
                     res["user"]["id"],
                     "EMAIL",
-                    "Welcome to SmartCoWork",
+                    "Welcome to Flexo Spaces",
                     f"Hi {full_name}, your account has been verified. You can now discover spaces and view live floorplans.",
                     f"Email ({email})"
                 )
@@ -439,7 +439,7 @@ class CoworkingRequestHandler(http.server.SimpleHTTPRequestHandler):
                 user["sub"],
                 "SMS",
                 f"Pass Ready: {unit['unit_identifier']}",
-                f"SmartCoWork Pass: Show QR {booking_code} at scanner to unlock your desk. Grace period ends in 15 mins.",
+                f"Flexo Spaces Pass: Show QR {booking_code} at scanner to unlock your desk. Grace period ends in 15 mins.",
                 "SMS Alert"
             )
 
@@ -508,7 +508,7 @@ class CoworkingRequestHandler(http.server.SimpleHTTPRequestHandler):
                 booking["user_id"],
                 "SMS",
                 f"Check-In Verified: {booking['unit_identifier']}",
-                f"Welcome to {booking['facility_name']}! Wi-Fi SSID: SmartCoWork-Guest (Pass: FastFiber2026). Enjoy your productive session.",
+                f"Welcome to {booking['facility_name']}! Wi-Fi SSID: FlexoSpaces-Guest (Pass: FastFiber2026). Enjoy your productive session.",
                 "SMS Check-in"
             )
 
@@ -811,7 +811,7 @@ def run_server(host="127.0.0.1", port=8000):
     httpd = socketserver.ThreadingTCPServer(server_address, CoworkingRequestHandler)
     httpd.allow_reuse_address = True
     print(f"==================================================================")
-    print(f"  Smart Co-Working Space Management | Real-Time Telemetry Hub     ")
+    print(f"  Flexo Spaces Management | Real-Time Telemetry Hub     ")
     print(f"  Server URL:           http://{host}:{port}/                     ")
     print(f"  Live SSE Stream:      http://{host}:{port}/api/telemetry/stream ")
     print(f"==================================================================")

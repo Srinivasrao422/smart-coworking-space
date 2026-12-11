@@ -1,4 +1,4 @@
-# SmartCoWork | Real-Time Workspace Intelligence & Management
+# Flexo Spaces | Real-Time Workspace Intelligence & Management
 
 An executive, full-stack co-working space discovery, evaluation, and reservation web platform inspired by **Flexo Spaces** and enterprise workplace management systems. 
 

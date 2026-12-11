@@ -525,7 +525,7 @@ def seed_db():
 
     # 8. Seed Initial Notifications
     notifications = [
-        ("n-01", "user-freelance-01", "EMAIL", "Welcome to SmartCoWork Platform", "Your account has been verified. You can now discover, inspect live floorplans, and reserve verified co-working spaces.", "Email (alex.dev@gmail.com)", now),
+        ("n-01", "user-freelance-01", "EMAIL", "Welcome to Flexo Spaces Platform", "Your account has been verified. You can now discover, inspect live floorplans, and reserve verified co-working spaces.", "Email (alex.dev@gmail.com)", now),
         ("n-02", "user-freelance-01", "SMS", "Reservation Active: Desk A-2", "Your reservation at Nexus Horizon Tech Hub is active. Your Digital Pass QR code is valid until 13:50.", "SMS (+1-800-555-0103)", start_slot)
     ]
 

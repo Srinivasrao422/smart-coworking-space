@@ -14,5 +14,5 @@ from app.server import run_server
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 8000))
     host = os.environ.get("HOST", "127.0.0.1")
-    print(f"\n[SmartCoWork] Booting system on http://{host}:{port}/ ...")
+    print(f"\n[Flexo Spaces] Booting system on http://{host}:{port}/ ...")
     run_server(host=host, port=port)
